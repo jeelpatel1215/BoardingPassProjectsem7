@@ -1,0 +1,12 @@
+Dashboard
+
+enable check-in
+current check-in flight
+Generate Boardingpass
+
+
+
+
+Airline name 
+tagline
+logo

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoardingPassAPI2", "BoardingPassAPI2.csproj", "{14A7F29B-9674-4D5A-A79C-B8CFAC1CFFBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{14A7F29B-9674-4D5A-A79C-B8CFAC1CFFBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14A7F29B-9674-4D5A-A79C-B8CFAC1CFFBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14A7F29B-9674-4D5A-A79C-B8CFAC1CFFBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14A7F29B-9674-4D5A-A79C-B8CFAC1CFFBD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1D515929-DA18-4041-9F0F-D519A9277124}
+	EndGlobalSection
+EndGlobal
